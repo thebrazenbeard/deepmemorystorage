@@ -14,6 +14,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import deep_memory_catalog as catalog
 
 
+import utils.transport
+import utils.session
 class InvalidCorpusPublicationTests(unittest.TestCase):
     @staticmethod
     def _invalid_union() -> dict[str, object]:
